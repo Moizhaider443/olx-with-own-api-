@@ -15,7 +15,7 @@ app.use('/api/auth', authRoutes);
 app.use('/api/users', userRoutes);
 app.use('/api/products', productRoutes);
 
-app.get('/api', (req, res) => {
+app.get('/', (req, res) => {
   res.json({ message: 'OLX Clone API is running' });
 });
 
